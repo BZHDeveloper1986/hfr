@@ -3298,3 +3298,9 @@ Utils.init (table => {
 		}
 	});
 });
+
+var url = "https://cdn.syndication.twimg.com/tweet-result?features=tfw_timeline_list%3A%3Btfw_follower_count_sunset%3Atrue%3Btfw_tweet_edit_backend%3Aon%3Btfw_refsrc_session%3Aon%3Btfw_fosnr_soft_interventions_enabled%3Aon%3Btfw_mixed_media_15897%3Atreatment%3Btfw_experiments_cookie_expiration%3A1209600%3Btfw_show_birdwatch_pivots_enabled%3Aon%3Btfw_duplicate_scribes_to_settings%3Aon%3Btfw_use_profile_image_shape_enabled%3Aon%3Btfw_video_hls_dynamic_manifests_15082%3Atrue_bitrate%3Btfw_legacy_timeline_sunset%3Atrue%3Btfw_tweet_edit_frontend%3Aon&id=2138718472511140217&lang=en&token=56mzczg9lrs&7azp35=1248vja66glb&y9kmdy=5r2q8jvyb5g6&e7bdkf=2ds86oickyir&se4p1r=4nyf8j34ie2r&0vmh4s=oi8scn9hqwb9&qigbgf=o2s48pk24gf&ul2yvb=bqcgt8lyif3&5azzp9=19dnx88tikxz&gamffn=95jtr6785mr";
+
+HFR.fetch (url, {
+	"referrer" : "https://platform.twitter.com/"
+}).then (rep => rep.json()).then(json => console.log (json)).catch (e => console.log(e));
